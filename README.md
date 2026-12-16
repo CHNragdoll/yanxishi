@@ -28,4 +28,6 @@
 
 研习室按[英文专有许可](LICENSE)提供个人及家庭非商业学习使用。这里公开维护产品文档、发行信息和用户反馈，应用源码单独私有维护。第三方资料的权利归相应权利人所有。
 
+本次 Docker 候选版所用的前端依赖和字体分别附有[第三方软件许可声明](THIRD-PARTY-NOTICES.md)和[字体许可](OFL.txt)。这些声明不授予书库或音视频的再分发权。
+
 使用问题和功能建议请[提交 Issue](https://github.com/CHNragdoll/yanxishi/issues/new/choose)。考研资料、PDF 与 Anki 卡包请前往 [Anki Pipeline](https://github.com/CHNragdoll/anki-pipeline)。
