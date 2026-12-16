@@ -4,6 +4,14 @@
 
 > **部署预览**　首个稳定镜像尚未公开。以下说明供提前准备环境，安装文件和校验值以正式发行页为准。
 
+## 镜像与隐私
+
+安装和更新脚本指向 `ghcr.io/chnragdoll/yanxishi-docker`。GitHub 项目名仍为 `CHNragdoll/yanxishi`。请勿用同名的旧测试镜像替换正式镜像。
+
+学习记录保存在部署电脑的 Docker 数据卷里。更新检查会向 GitHub Container Registry 请求镜像版本信息。访问外部资源时，服务提供方能看到网络请求。提交问题时，请先遮住账号信息、管理码和个人笔记，不要上传数据库或备份。
+
+[英文软件许可](LICENSE)适用于研习室自有软件。另见[前端依赖许可声明](THIRD-PARTY-NOTICES.md)和[字体许可](OFL.txt)。
+
 ## 运行要求
 
 - Apple 芯片或 x86-64 电脑，使用 Linux 容器和 Docker Compose v2.20 或更高版本。Windows 用户在 WSL 中操作。
