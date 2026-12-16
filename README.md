@@ -1,2 +1,31 @@
-# yanxishi
-研习室 · 考研真题练习、红宝书查词、批注与间隔复习。产品指南、Docker 部署说明与问题反馈。
+# 研习室 · Yanxishi
+
+[官网](https://chnragdoll.github.io/yanxishi/) · [使用指南](https://chnragdoll.github.io/yanxishi/guide.html#guide/start) · [Docker 部署](DEPLOY.md) · [版本发布](https://github.com/CHNragdoll/yanxishi/releases) · [问题与建议](https://github.com/CHNragdoll/yanxishi/issues/new/choose)
+
+研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
+
+> **发布进度**　官网和使用指南已开放。Docker 个人版正在进行首次发布前验证，尚未提供公开镜像和安装脚本。可在本页右上角选择 Watch → Custom → Releases 接收版本通知。
+
+[![播放研习室产品短片，从一个单词回到原题](https://chnragdoll.github.io/yanxishi/trailer.jpg)](https://chnragdoll.github.io/yanxishi/#show)
+
+[产品短片 · 1:31](https://chnragdoll.github.io/yanxishi/trailer.mp4?v=85f9edb3e73f)　｜　[完整演示 · 10:59](https://chnragdoll.github.io/yanxishi/tour.mp4?v=8cd3ef41fe69)　｜　[预告短片 · 1:35](https://chnragdoll.github.io/yanxishi/teaser.mp4)
+
+## 从一道题开始
+
+| 想做什么 | 操作指南 |
+| --- | --- |
+| 按科目和年份选卷，整卷计时或逐题练习 | [选卷](https://chnragdoll.github.io/yanxishi/guide.html#guide/papers) · [专注答题](https://chnragdoll.github.io/yanxishi/guide.html#guide/work) · [交卷与订正](https://chnragdoll.github.io/yanxishi/guide.html#guide/submit) |
+| 在试卷里查词，听英美发音，按词义看历年例句 | [英语真题](https://chnragdoll.github.io/yanxishi/guide.html#guide/english) · [红宝书](https://chnragdoll.github.io/yanxishi/guide.html#guide/words) |
+| 框选公式、手写推导，把容易混淆的选项摘成卡片 | [批注制卡](https://chnragdoll.github.io/yanxishi/guide.html#guide/mark) · [手绘与公式](https://chnragdoll.github.io/yanxishi/guide.html#guide/ink) |
+| 把真题连到书页，用思维导图整理知识点 | [阅读与图谱](https://chnragdoll.github.io/yanxishi/guide.html#guide/books) · [双向链接](https://chnragdoll.github.io/yanxishi/guide.html#guide/links) |
+| 分别安排单词和错题复习，回看学习记录 | [单词计划](https://chnragdoll.github.io/yanxishi/guide.html#guide/daily) · [错题本](https://chnragdoll.github.io/yanxishi/guide.html#guide/wrong) · [学习记录](https://chnragdoll.github.io/yanxishi/guide.html#guide/history) |
+
+## 本机部署与数据
+
+个人版在自己的电脑上运行，每个账号单独保存学习记录。电脑关机时，本机服务也会停止。请先了解[运行要求、更新和备份恢复](DEPLOY.md)。
+
+## 许可与反馈
+
+研习室按[英文专有许可](LICENSE)提供个人及家庭非商业学习使用。这里公开维护产品文档、发行信息和用户反馈，应用源码单独私有维护。第三方资料的权利归相应权利人所有。
+
+使用问题和功能建议请[提交 Issue](https://github.com/CHNragdoll/yanxishi/issues/new/choose)。考研资料、PDF 与 Anki 卡包请前往 [Anki Pipeline](https://github.com/CHNragdoll/anki-pipeline)。

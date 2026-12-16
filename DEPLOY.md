@@ -1,0 +1,35 @@
+# 研习室 Docker 个人版
+
+[返回项目首页](README.md) · [查看发布记录](https://github.com/CHNragdoll/yanxishi/releases) · [查看完整演示](https://chnragdoll.github.io/yanxishi/guide.html#guide/start)
+
+> **部署预览**　首个稳定镜像尚未公开。以下说明供提前准备环境，安装文件和校验值以正式发行页为准。
+
+## 运行要求
+
+- Apple 芯片或 x86-64 电脑，使用 Linux 容器和 Docker Compose v2.20 或更高版本。Windows 用户在 WSL 中操作。
+- 至少预留 25 GB 空间，另为备份和旧镜像预留空间。首次安装需要访问 Docker Hub 和 GitHub Container Registry。
+- 默认学习入口为 `http://127.0.0.1:8786/`，管理入口为 `http://127.0.0.1:8787/`。两者仅监听本机。部分发音和外部资源下载需要联网。
+
+## 正式发布后如何安装
+
+从同一版本的发行页下载 `study` 和 `study.sha256`，放在同一目录。先阅读[英文许可](LICENSE)，再在该目录打开终端。macOS 使用 `shasum -a 256 -c study.sha256`，Linux 使用 `sha256sum -c study.sha256`。校验失败请停止操作。
+
+校验通过后运行 `sh study install`，按提示确认许可并保存管理码。打开学习入口，注册个人账号。管理码与学习密码分开保管。
+
+## 更新、备份与恢复
+
+管理页每六小时检查一次更新。也能手动检查，确认后点击「备份并更新」。程序和书库都通过同一镜像更新。更新期间学习服务会短暂停止，完成后需要重新登录。
+
+| 操作 | 在启动脚本所在目录执行 |
+| --- | --- |
+| 查看状态和备份编号 | `sh study status` |
+| 打开管理服务 | `sh study manage` |
+| 立即备份 | `sh study backup` |
+| 备份后更新 | `sh study update` |
+| 恢复指定快照 | `sh study restore 备份编号` |
+| 回退到上一个版本及配套数据 | `sh study rollback` |
+| 停止或重新启动 | `sh study stop` 或 `sh study start` |
+
+备份目录为 `~/.yanxishi-docker/backups`。备份包含账号、学习记录、批注、笔记和图片，未加密。请把完整编号目录另存到安全磁盘。只读书库和登录会话不在备份里。
+
+恢复和回退会切换到快照时的数据，之后新增的记录不会自动合并。先备份并核对编号，再按提示输入 `RESTORE`。请勿删除 Docker 数据卷或将管理端口开放到公网。
