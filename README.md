@@ -4,9 +4,15 @@
 
 研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
 
-> **Docker 个人版**　[查看部署指南](DEPLOY.md) · [下载启动脚本和校验文件](https://github.com/CHNragdoll/yanxishi/releases/latest)。程序和书库在自己的电脑上运行。后续版本可在管理页检查更新。
+**Docker 个人版**　启动 Docker 后，在 macOS、Linux 或 Windows 的 WSL 终端运行以下命令。请预留至少 25 GB。
 
-[![播放研习室产品短片，从一个单词回到原题](https://chnragdoll.github.io/yanxishi/trailer.jpg)](https://chnragdoll.github.io/yanxishi/#show)
+```sh
+curl -fsSL https://chnragdoll.github.io/yanxishi/install.sh | sh
+```
+
+脚本会自动下载并校验启动文件。阅读许可，同意后输入 `ACCEPT`。保存管理码，启动完成后打开 [本机研习室](http://localhost:8786/)。[部署指南与手动安装](DEPLOY.md) · [新版讨论帖](https://github.com/CHNragdoll/anki-pipeline/discussions/119)
+
+https://github.com/user-attachments/assets/0796e004-f462-4124-ae78-55fa0f0b5372
 
 [产品短片 · 1:31](https://chnragdoll.github.io/yanxishi/trailer.mp4?v=85f9edb3e73f)　｜　[完整演示 · 10:59](https://chnragdoll.github.io/yanxishi/tour.mp4?v=8cd3ef41fe69)　｜　[预告短片 · 1:35](https://chnragdoll.github.io/yanxishi/teaser.mp4)
 
