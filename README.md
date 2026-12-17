@@ -4,6 +4,10 @@
 
 研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
 
+**Windows x64 预览版**　[下载轻量版 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) · [完整离线版与校验文件](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) · [安装、隐私与更新](WINDOWS.md)
+
+轻量版按需下载。完整离线版请将 Offline 安装程序与三个书库分卷放在一起，双击 EXE 安装。两版无需 Docker，预览版未经发布者签名。
+
 **Mac 预览版**　适用于 Apple 芯片、macOS 14 及以上，无需 Docker。
 
 [轻量版 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) · [完整本地版 · 5.63 GB 与校验文件](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) · [安装、隐私与更新](MAC.md)
