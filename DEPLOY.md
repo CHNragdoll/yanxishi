@@ -2,7 +2,7 @@
 
 [返回项目首页](README.md) · [查看发布记录](https://github.com/CHNragdoll/yanxishi/releases) · [查看完整演示](https://chnragdoll.github.io/yanxishi/guide.html#guide/start)
 
-> [下载启动脚本及校验文件](https://github.com/CHNragdoll/yanxishi/releases/latest)。镜像支持 ARM64 和 AMD64，首次安装由脚本自动拉取，无需 GitHub 令牌。
+> 镜像支持 ARM64 和 AMD64，首次安装由脚本自动拉取，无需 GitHub 令牌。
 
 ## 镜像与隐私
 
@@ -20,13 +20,25 @@
 
 ## 首次安装
 
-从同一版本的发行页下载 `study` 和 `study.sha256`，放在同一目录。先阅读[英文许可](LICENSE)，再在该目录打开终端。macOS 使用 `shasum -a 256 -c study.sha256`，Linux 使用 `sha256sum -c study.sha256`。校验失败请停止操作。
+启动 Docker，在交互式终端运行下方命令。可先查看[安装脚本](https://chnragdoll.github.io/yanxishi/install.sh)和[英文许可](LICENSE)。
+
+```sh
+curl -fsSL https://chnragdoll.github.io/yanxishi/install.sh | sh
+```
+
+脚本会下载 v1.0.0 的启动文件并核对 SHA-256。阅读许可，同意后输入 `ACCEPT`。首次拉取书库需要一些时间。启动后保存管理码，打开 [学习入口](http://localhost:8786/) 注册账号。已有安装请直接在管理页更新。
+
+### 手动安装（可选）
+
+从[同一版本的发行页](https://github.com/CHNragdoll/yanxishi/releases/latest)下载 `study` 和 `study.sha256`，放在同一目录。先阅读[英文许可](LICENSE)，再在该目录打开终端。macOS 使用 `shasum -a 256 -c study.sha256`，Linux 使用 `sha256sum -c study.sha256`。校验失败请停止操作。
 
 校验通过后运行 `sh study install`。阅读并同意许可后输入 `ACCEPT`，等待终端显示启动完成。请保存终端给出的管理码。打开学习入口，注册个人账号。管理码与学习密码分开保管。
 
 ## 更新、备份与恢复
 
 管理页每六小时检查一次更新。也能手动检查，确认后点击「备份并更新」。程序、指南、视频和书库随同一个版本发布。Docker 会复用本机已有且摘要未变的层。仅更新功能时，未变化的书库和视频无需重新下载。更新期间学习服务会短暂停止，完成后需要重新登录。
+
+一键安装后，先运行 `cd ~/.yanxishi-docker`，再执行下表命令。
 
 | 操作 | 在启动脚本所在目录执行 |
 | --- | --- |
