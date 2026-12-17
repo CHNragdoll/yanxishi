@@ -4,6 +4,12 @@
 
 研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
 
+**Mac 预览版**　适用于 Apple 芯片、macOS 14 及以上，无需 Docker。
+
+[轻量版 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) · [完整本地版 · 5.63 GB 与校验文件](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) · [安装、隐私与更新](MAC.md)
+
+轻量版按需下载，也可以在「下载 → 离线书库」后台下载全部书库。完整本地版自带书库、指南和视频。两版均未通过 Apple 公证，请先核对来源和 SHA-256。
+
 **Docker 个人版**　启动 Docker 后，在 macOS、Linux 或 Windows 的 WSL 终端运行以下命令。请预留至少 25 GB。
 
 ```sh

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<channel><title>研习室轻量版</title><item>
+<title>研习室轻量版 1.0.0 Preview 3</title>
+<sparkle:version>3</sparkle:version><sparkle:shortVersionString>1.0.0 Preview 3</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+<description>修复本机端口被占用时无法启动的问题。</description>
+<enclosure url="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg" type="application/octet-stream" sparkle:edSignature="zD9hahNCeHshEem/3+wwv/vUTSund0BHGS6MpnNW/3abUmaDhaMdf92/tYTcTo2xiB9DmQWJ/HBrX5NzbrwqCQ==" length="301189629"></enclosure>
+</item></channel></rss><!-- sparkle-signatures:
+edSignature: Bx13b4iUtXvHzh5M/cpbKPv1yu6T/EJ3pLjWhJqoy4LyI3Dc6vLgXjlfMy8EcupKjeeYvBc77mq9eq5kNaN9BQ==
+length: 1068
+-->
