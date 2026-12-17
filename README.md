@@ -1,49 +1,126 @@
-# 研习室 · Yanxishi
+<p align="center">
+  <a href="https://chnragdoll.github.io/yanxishi/"><img src="assets/book.svg" width="84" height="84" alt="研习室"></a>
+</p>
 
-[官网](https://chnragdoll.github.io/yanxishi/) · [使用指南](https://chnragdoll.github.io/yanxishi/guide.html#guide/start) · [Docker 部署](DEPLOY.md) · [版本发布](https://github.com/CHNragdoll/yanxishi/releases) · [问题与建议](https://github.com/CHNragdoll/yanxishi/issues/new/choose)
+<h1 align="center">研习室 · Yanxishi</h1>
 
-研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
+<p align="center"><strong>在考研真题里查词、手写推导，把错题和批注做成下一次的复习卡。</strong></p>
 
-**Windows x64 预览版**　[下载轻量版 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) · [完整离线版与校验文件](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) · [安装、隐私与更新](WINDOWS.md)
+<p align="center">
+  <a href="https://github.com/CHNragdoll/yanxishi/stargazers"><img src="https://img.shields.io/github/stars/CHNragdoll/yanxishi?style=flat&amp;logo=github&amp;label=Stars&amp;color=ca8a04" alt="GitHub Stars"></a>
+  <a href="https://github.com/CHNragdoll/yanxishi/releases"><img src="https://img.shields.io/github/downloads/CHNragdoll/yanxishi/total?style=flat&amp;label=Asset%20downloads&amp;color=0078d4" alt="GitHub Release 附件累计下载次数（含分卷和校验文件）"></a>
+  <a href="https://github.com/CHNragdoll/yanxishi/issues"><img src="https://img.shields.io/github/issues/CHNragdoll/yanxishi?style=flat&amp;label=Issues&amp;color=0f8975" alt="未关闭的问题"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Proprietary-6554b0" alt="研习室专有许可"></a>
+</p>
 
-轻量版按需下载。完整离线版请将 Offline 安装程序与三个书库分卷放在一起，双击 EXE 安装。两版无需 Docker，预览版未经发布者签名。
+<p align="center">
+  <a href="WINDOWS.md"><img src="assets/windows-x64.svg" alt="Windows x64 预览版安装指南"></a>
+  <a href="MAC.md"><img src="https://img.shields.io/badge/macOS%20ARM64-Preview-3969ae?logo=apple&amp;logoColor=white" alt="Apple 芯片 Mac 预览版安装指南"></a>
+  <a href="DEPLOY.md"><img src="https://img.shields.io/badge/Docker-AMD64%20%7C%20ARM64-1679ce?logo=docker&amp;logoColor=white" alt="Docker 双架构部署指南"></a>
+</p>
 
-**Mac 预览版**　适用于 Apple 芯片、macOS 14 及以上，无需 Docker。
+<p align="center">
+  <a href="https://chnragdoll.github.io/yanxishi/">官网</a> ·
+  <a href="https://chnragdoll.github.io/yanxishi/guide.html#guide/start">使用指南</a> ·
+  <a href="https://github.com/CHNragdoll/yanxishi/releases">所有版本</a> ·
+  <a href="https://github.com/CHNragdoll/yanxishi/discussions">讨论区</a> ·
+  <a href="https://github.com/CHNragdoll/yanxishi/issues/new/choose">问题与建议</a>
+</p>
 
-[轻量版 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) · [完整本地版 · 5.63 GB 与校验文件](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) · [安装、隐私与更新](MAC.md)
+## 下载研习室
 
-轻量版按需下载，也可以在「下载 → 离线书库」后台下载全部书库。完整本地版自带书库、指南和视频。两版均未通过 Apple 公证，请先核对来源和 SHA-256。
+初次使用推荐**轻量版**，打开资料时按需下载。经常断网学习，可以选择**完整版**，书库、指南和演示视频都在本机。
 
-**Docker 个人版**　启动 Docker 后，在 macOS、Linux 或 Windows 的 WSL 终端运行以下命令。请预留至少 25 GB。
+| 系统 | 轻量版 | 完整版与校验文件 |
+| --- | --- | --- |
+| [Windows 10 / 11 · x64](WINDOWS.md) | [下载 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) | [安装程序 + 3 个分卷](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) |
+| [macOS 14+ · Apple 芯片](MAC.md) | [下载 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) | [3 个分卷 + 合并工具 · 5.63 GB](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) |
 
-```sh
-curl -fsSL https://chnragdoll.github.io/yanxishi/install.sh | sh
-```
+桌面版无需 Docker。Windows 预览版未签名，Mac 预览版未经 Apple 公证，请先核对来源和 SHA-256。
 
-脚本会自动下载并校验启动文件。阅读许可，同意后输入 `ACCEPT`。保存管理码，启动完成后打开 [本机研习室](http://localhost:8786/)。[部署指南与手动安装](DEPLOY.md) · [新版讨论帖](https://github.com/CHNragdoll/anki-pipeline/discussions/119)
+[Windows 安装](#windows-安装) · [Mac 安装](#mac-安装) · [Docker 一键部署](#docker-一键部署) · [常见问题](#常见问题)
+
+## 产品短片 · 1 分 31 秒
 
 https://github.com/user-attachments/assets/0796e004-f462-4124-ae78-55fa0f0b5372
 
 [产品短片 · 1:31](https://chnragdoll.github.io/yanxishi/trailer.mp4?v=85f9edb3e73f)　｜　[完整演示 · 10:59](https://chnragdoll.github.io/yanxishi/tour.mp4?v=8cd3ef41fe69)　｜　[预告短片 · 1:35](https://chnragdoll.github.io/yanxishi/teaser.mp4)
 
-## 从一道题开始
+更多功能请到[研习室官网](https://chnragdoll.github.io/yanxishi/)探索，或按[使用指南](https://chnragdoll.github.io/yanxishi/guide.html#guide/start)逐步体验。[考研 PDF 与 Anki 卡包](https://github.com/CHNragdoll/anki-pipeline)可单独下载。
 
-| 想做什么 | 操作指南 |
-| --- | --- |
-| 按科目和年份选卷，整卷计时或逐题练习 | [选卷](https://chnragdoll.github.io/yanxishi/guide.html#guide/papers) · [专注答题](https://chnragdoll.github.io/yanxishi/guide.html#guide/work) · [交卷与订正](https://chnragdoll.github.io/yanxishi/guide.html#guide/submit) |
-| 在试卷里查词，听英美发音，按词义看历年例句 | [英语真题](https://chnragdoll.github.io/yanxishi/guide.html#guide/english) · [红宝书](https://chnragdoll.github.io/yanxishi/guide.html#guide/words) |
-| 框选公式、手写推导，把容易混淆的选项摘成卡片 | [批注制卡](https://chnragdoll.github.io/yanxishi/guide.html#guide/mark) · [手绘与公式](https://chnragdoll.github.io/yanxishi/guide.html#guide/ink) |
-| 把真题连到书页，用思维导图整理知识点 | [阅读与图谱](https://chnragdoll.github.io/yanxishi/guide.html#guide/books) · [双向链接](https://chnragdoll.github.io/yanxishi/guide.html#guide/links) |
-| 分别安排单词和错题复习，回看学习记录 | [单词计划](https://chnragdoll.github.io/yanxishi/guide.html#guide/daily) · [错题本](https://chnragdoll.github.io/yanxishi/guide.html#guide/wrong) · [学习记录](https://chnragdoll.github.io/yanxishi/guide.html#guide/history) |
+## 安装与部署
 
-## 本机部署与数据
+### Windows 安装
 
-个人版在自己的电脑上运行，每个账号单独保存学习记录。电脑关机时，本机服务也会停止。请先了解[运行要求、更新和备份恢复](DEPLOY.md)。
+适用于 Windows 10 / 11 x64。安装后会在默认浏览器里打开研习室。
 
-## 许可与反馈
+1. **准备文件。** 轻量版只需 `Lite` EXE。完整版请预留 15 GB，从[同一发布页](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1)下载 `Offline` EXE 和 `.part01`、`.part02`、`.part03`，四个文件放在同一文件夹，保留原名，无需解压。
+2. **校验文件。** 在下载目录打开 PowerShell，运行下方命令，逐项对照发布页的 `SHA256SUMS.txt`。摘要不符或系统报告风险时请停止安装。
+
+   ```powershell
+   Get-FileHash .\Yanxishi-* -Algorithm SHA256
+   ```
+
+3. **安装并启动。** 双击所选版本的 EXE，完成后从开始菜单打开研习室，注册本机账号。学习时保留控制窗口，误关浏览器标签页可以点「打开研习室」返回。
+
+[Windows 安装、隐私与更新说明](WINDOWS.md)
+
+### Mac 安装
+
+适用于搭载 Apple 芯片、运行 macOS 14 或更高版本的 Mac。
+
+1. **准备文件。** 轻量版直接下载 DMG。完整版请预留 18 GB，从[同一发布页](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3)下载三个分卷和 `Join-Yanxishi.zip`。确认来源后解压工具，将 `Join-Yanxishi.command` 与三个分卷放在同一文件夹，双击工具合并为 DMG。
+2. **校验磁盘映像。** 在终端输入 `shasum -a 256`，加一个空格，将 DMG 拖入终端后回车。核对对应的 `.sha256` 文件，摘要一致后再打开。
+3. **安装并启动。** 把研习室拖入「应用程序」，推出磁盘映像，从「应用程序」打开。若系统提示无法验证开发者，请先阅读 [Mac 首次打开说明](MAC.md#首次打开)。如提示文件损坏或存在恶意软件，请停止安装。
+
+### Docker 一键部署
+
+适用于 macOS、Linux 和 Windows 的 WSL 环境，支持 AMD64 和 ARM64。请先启动 Docker，使用 Linux 容器和 Docker Compose 2.20 或更高版本，至少预留 25 GB，备份另计。
+
+1. 确认能访问 Docker Hub 和 GitHub 容器仓库。首次安装无需 GitHub 令牌，也无需手动下载启动文件。查看[安装脚本](https://chnragdoll.github.io/yanxishi/install.sh)和[使用许可](LICENSE)后，在终端运行：
+
+   ```sh
+   curl -fsSL https://chnragdoll.github.io/yanxishi/install.sh | sh
+   ```
+
+2. 同意许可后输入 `ACCEPT`。脚本会校验启动文件、拉取镜像和书库。等终端提示启动完成，保存好管理码。
+3. 打开[本机研习室](http://localhost:8786/)注册学习账号。[管理页](http://127.0.0.1:8787/)使用单独的管理码。请勿将管理端口开放到公网。
+
+已有安装可直接在管理页更新。需要手动安装或恢复数据时，请查看 [Docker 部署指南](DEPLOY.md)。
+
+## 常见问题
+
+**轻量版可以离线用吗？**
+
+在「下载 → 离线书库」选择科目，或点「后台下载全部」。完整书库约 4.84 GB。下载时保持应用运行，退出后可手动续传。断网前请确认需要的原卷和逐题练习都已下载。轻量版演示视频、部分发音和外部链接仍需联网。
+
+**学习记录在哪里？换版本前怎么备份？**
+
+同一台电脑、同一系统用户下，桌面轻量版与完整版共用本机记录。切换前完全退出另一版。Docker 使用独立数据卷。本机账号密码无法找回，请妥善保管。
+
+| 版本 | 备份方法 | 更新入口 |
+| --- | --- | --- |
+| Windows | 在控制窗口退出，复制整个 `%LOCALAPPDATA%\Yanxishi` | 控制窗口 → 检查更新 |
+| Mac | 按 ⌘Q 退出，复制整个 `~/Library/Application Support/Yanxishi/` | 研习室 → 检查更新… |
+| Docker | 在 `~/.yanxishi-docker` 中运行 `sh study backup`，另存 `backups` 下的完整编号目录 | 管理页 → 备份并更新 |
+
+升级前先备份。Mac 完整版当前采用分卷发布，从旧版升级需手动合并安装。Docker 更新会复用内容未变的镜像层。备份含账号和笔记，请勿公开分享。
+
+**Docker 启动后打不开怎么办？**
+
+确认 Docker 正在运行，在部署电脑上打开学习入口。一键安装的用户可以先检查服务状态：
+
+```sh
+cd ~/.yanxishi-docker
+sh study status
+```
+
+若服务已停止，运行 `sh study start`。若只有管理页打不开，运行 `sh study manage`。请保留数据卷，反馈问题时遮住账号、管理码和个人笔记。
+
+## 反馈与许可
+
+[报告问题或提出建议](https://github.com/CHNragdoll/yanxishi/issues/new/choose) · [参加研习室讨论](https://github.com/CHNragdoll/yanxishi/discussions) · [查看 Anki Pipeline 原讨论帖](https://github.com/CHNragdoll/anki-pipeline/discussions/119)
 
 研习室按[英文专有许可](LICENSE)提供个人及家庭非商业学习使用。这里公开维护产品文档、发行信息和用户反馈，应用源码单独私有维护。第三方资料的权利归相应权利人所有。
 
 Docker 个人版所用的前端依赖和字体分别附有[第三方软件许可声明](THIRD-PARTY-NOTICES.md)和[字体许可](OFL.txt)。这些声明不授予书库或音视频的再分发权。
-
-使用问题和功能建议请[提交 Issue](https://github.com/CHNragdoll/yanxishi/issues/new/choose)。考研资料、PDF 与 Anki 卡包请前往 [Anki Pipeline](https://github.com/CHNragdoll/anki-pipeline)。
