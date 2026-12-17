@@ -27,6 +27,18 @@
   <a href="https://github.com/CHNragdoll/yanxishi/issues/new/choose">问题与建议</a>
 </p>
 
+<p align="center">
+  <strong>考研资料主仓库 · <a href="https://github.com/CHNragdoll/anki-pipeline">Anki Pipeline</a></strong><br>
+  <a href="https://github.com/CHNragdoll/anki-pipeline#math-downloads">历年真题与答案详解</a> ·
+  <a href="https://github.com/CHNragdoll/anki-pipeline#workbook-downloads">打印做题本</a> ·
+  <a href="https://github.com/CHNragdoll/anki-pipeline#备考笔记">政治笔记与英语词卡</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CHNragdoll/anki-pipeline"><img src="https://img.shields.io/github/stars/CHNragdoll/anki-pipeline?style=for-the-badge&amp;logo=github&amp;label=Star%20Anki%20Pipeline&amp;color=f5b942" alt="前往 Anki Pipeline 主仓库点 Star"></a><br>
+  如果这些资料帮到了你，欢迎到 <a href="https://github.com/CHNragdoll/anki-pipeline"><strong>Anki Pipeline</strong></a> 首页，点击右上角的 ⭐ Star 支持项目。
+</p>
+
 ## 下载研习室
 
 初次使用推荐**轻量版**，打开资料时按需下载。经常断网学习，可以选择**完整版**，书库、指南和演示视频都在本机。
