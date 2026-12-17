@@ -4,7 +4,7 @@
 
 研习室把考研真题、批注、单词和复习计划放在同一个学习空间里。比如在英语试卷里点一下 *objective*，就能查看它在红宝书里的不同词义。点开例句旁的箭头，还能回到那一年的原题。
 
-> **发布进度**　官网和使用指南已开放。Docker 个人版正在进行首次发布前验证，尚未提供公开镜像和安装脚本。可在本页右上角选择 Watch → Custom → Releases 接收版本通知。
+> **Docker 个人版**　[查看部署指南](DEPLOY.md) · [下载启动脚本和校验文件](https://github.com/CHNragdoll/yanxishi/releases/latest)。程序和书库在自己的电脑上运行。后续版本可在管理页检查更新。
 
 [![播放研习室产品短片，从一个单词回到原题](https://chnragdoll.github.io/yanxishi/trailer.jpg)](https://chnragdoll.github.io/yanxishi/#show)
 
@@ -28,6 +28,6 @@
 
 研习室按[英文专有许可](LICENSE)提供个人及家庭非商业学习使用。这里公开维护产品文档、发行信息和用户反馈，应用源码单独私有维护。第三方资料的权利归相应权利人所有。
 
-本次 Docker 候选版所用的前端依赖和字体分别附有[第三方软件许可声明](THIRD-PARTY-NOTICES.md)和[字体许可](OFL.txt)。这些声明不授予书库或音视频的再分发权。
+Docker 个人版所用的前端依赖和字体分别附有[第三方软件许可声明](THIRD-PARTY-NOTICES.md)和[字体许可](OFL.txt)。这些声明不授予书库或音视频的再分发权。
 
 使用问题和功能建议请[提交 Issue](https://github.com/CHNragdoll/yanxishi/issues/new/choose)。考研资料、PDF 与 Anki 卡包请前往 [Anki Pipeline](https://github.com/CHNragdoll/anki-pipeline)。
