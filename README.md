@@ -21,8 +21,8 @@
 
 <p align="center">
   <a href="https://chnragdoll.github.io/yanxishi/">官网</a> ·
-  <a href="https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/">打开网页版</a> ·
-  <a href="https://chnragdoll.github.io/yanxishi/#pwa">安装 PWA</a> ·
+  <a href="https://yanxishi.dad.ac.cn/">打开网页版</a> ·
+  <a href="https://yanxishi.dad.ac.cn/yanxishi/app/">安装 PWA</a> ·
   <a href="https://chnragdoll.github.io/yanxishi/guide.html#guide/start">使用指南</a> ·
   <a href="https://github.com/CHNragdoll/yanxishi/releases">所有版本</a> ·
   <a href="https://github.com/CHNragdoll/yanxishi/discussions">讨论区</a> ·
@@ -47,10 +47,12 @@
 
 | 使用方式 | 打开或下载 | 离线使用 |
 | --- | --- | --- |
-| 网页版 | [免注册，直接做题](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/) | 先保存需要的试卷 |
-| PWA | [安装到主屏幕或桌面](https://chnragdoll.github.io/yanxishi/#pwa) | 按需保存，不会自动下载整套书库 |
+| 网页版 | [免注册，直接做题](https://yanxishi.dad.ac.cn/) | 先保存需要的试卷 |
+| PWA | [安装到主屏幕或桌面](https://yanxishi.dad.ac.cn/yanxishi/app/) | 按需保存，不会自动下载整套书库 |
 | [Windows 10 / 11 · x64](WINDOWS.md) | 轻量版 · [下载 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) | 完整离线版 · [安装程序 + 3 个分卷](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) |
 | [macOS 14+ · Apple 芯片](MAC.md) | 轻量版 · [下载 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) | 完整本地版 · [3 个分卷 + 合并工具 · 5.63 GB](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) |
+
+**用过旧网址？** 学习记录不会自动迁移。请先在旧版的「下载 → 本机备份」中选择「导出备份」。在新网址开始学习前，到同一位置选择「恢复备份」。恢复时需要空白环境。
 
 网页版和 PWA 使用 Cloudflare 免费服务。首次打开和下载新资料时需要联网，网络或服务波动可能影响加载。桌面版的[校验文件和分卷下载](https://chnragdoll.github.io/yanxishi/#install)按系统列在官网。
 
@@ -70,11 +72,11 @@ https://github.com/user-attachments/assets/0796e004-f462-4124-ae78-55fa0f0b5372
 
 ### 网页版使用
 
-在手机、平板或电脑上[打开研习室](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)，无需注册。要离线做题，在「下载」里选择科目和年份，点击「下载试卷」，等到显示「已保存」再断网。
+在手机、平板或电脑上[打开研习室](https://yanxishi.dad.ac.cn/)，无需注册。要离线做题，在「下载」里选择科目和年份，点击「下载试卷」，等到显示「已保存」再断网。
 
 ### PWA 安装
 
-PWA 是安装到设备上的网页版。先用浏览器[打开研习室](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)，再按设备操作。
+PWA 是安装到设备上的网页版。先用浏览器[打开研习室](https://yanxishi.dad.ac.cn/yanxishi/app/)，再按设备操作。
 
 - **iPhone / iPad**　用 Safari 打开，点「分享」→「添加到主屏幕」。
 - **安卓 / 电脑**　用 Chrome 或 Edge 打开，点页面上的安装按钮，或在浏览器菜单里选择安装。
