@@ -45,16 +45,18 @@
 
 **长期备考建议直接下载 [Windows 完整离线版](https://chnragdoll.github.io/yanxishi/#windows-offline) 或 [Mac 完整本地版](https://chnragdoll.github.io/yanxishi/#mac-offline)。** 书库、指南和演示视频都在本机。空间有限时可选轻量版，按需下载资料。
 
-[网页版](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)免注册，打开即可做题。也可以[安装为 PWA](https://chnragdoll.github.io/yanxishi/#pwa)，从主屏幕或桌面打开同一个网页版。两种方式都使用 Cloudflare 免费服务，首次打开和下载新资料时可能受网络或服务波动影响。安装 PWA 不会自动下载全部资料，断网前请在「下载」里保存需要的试卷。
-
-| 系统 | 轻量版 | 完整版与校验文件 |
+| 使用方式 | 打开或下载 | 离线使用 |
 | --- | --- | --- |
-| [Windows 10 / 11 · x64](WINDOWS.md) | [下载 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) | [安装程序 + 3 个分卷](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) |
-| [macOS 14+ · Apple 芯片](MAC.md) | [下载 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) | [3 个分卷 + 合并工具 · 5.63 GB](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) |
+| 网页版 | [免注册，直接做题](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/) | 先保存需要的试卷 |
+| PWA | [安装到主屏幕或桌面](https://chnragdoll.github.io/yanxishi/#pwa) | 按需保存，不会自动下载整套书库 |
+| [Windows 10 / 11 · x64](WINDOWS.md) | 轻量版 · [下载 EXE](https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe) | 完整离线版 · [安装程序 + 3 个分卷](https://github.com/CHNragdoll/yanxishi/releases/tag/win-v1.0.0-preview.1) |
+| [macOS 14+ · Apple 芯片](MAC.md) | 轻量版 · [下载 DMG · 301 MB](https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg) | 完整本地版 · [3 个分卷 + 合并工具 · 5.63 GB](https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3) |
+
+网页版和 PWA 使用 Cloudflare 免费服务。首次打开和下载新资料时需要联网，网络或服务波动可能影响加载。桌面版的[校验文件和分卷下载](https://chnragdoll.github.io/yanxishi/#install)按系统列在官网。
 
 桌面版无需 Docker。Windows 预览版未签名，Mac 预览版未经 Apple 公证，请先核对来源和 SHA-256。
 
-[Windows 安装](#windows-安装) · [Mac 安装](#mac-安装) · [Docker 一键部署](#docker-一键部署) · [常见问题](#常见问题)
+[网页版使用](#网页版使用) · [PWA 安装](#pwa-安装) · [Windows 安装](#windows-安装) · [Mac 安装](#mac-安装) · [Docker 一键部署](#docker-一键部署) · [常见问题](#常见问题)
 
 ## 产品短片 · 1 分 31 秒
 
@@ -65,6 +67,20 @@ https://github.com/user-attachments/assets/0796e004-f462-4124-ae78-55fa0f0b5372
 更多功能请到[研习室官网](https://chnragdoll.github.io/yanxishi/)探索，或按[使用指南](https://chnragdoll.github.io/yanxishi/guide.html#guide/start)逐步体验。[考研 PDF 与 Anki 卡包](https://github.com/CHNragdoll/anki-pipeline)可单独下载。
 
 ## 安装与部署
+
+### 网页版使用
+
+在手机、平板或电脑上[打开研习室](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)，无需注册。要离线做题，在「下载」里选择科目和年份，点击「下载试卷」，等到显示「已保存」再断网。
+
+### PWA 安装
+
+PWA 是安装到设备上的网页版。先用浏览器[打开研习室](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)，再按设备操作。
+
+- **iPhone / iPad**　用 Safari 打开，点「分享」→「添加到主屏幕」。
+- **安卓 / 电脑**　用 Chrome 或 Edge 打开，点页面上的安装按钮，或在浏览器菜单里选择安装。
+- **鸿蒙**　在浏览器菜单里找「添加至桌面」。部分设备只会创建网页快捷方式。
+
+安装后从图标打开研习室，确认所需试卷已保存。学习记录保存在当前浏览器或应用内，不会自动跨设备同步。换设备或清除站点数据前，请到「下载 → 本机备份」导出记录。
 
 ### Windows 安装
 
