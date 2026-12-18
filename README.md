@@ -21,6 +21,8 @@
 
 <p align="center">
   <a href="https://chnragdoll.github.io/yanxishi/">官网</a> ·
+  <a href="https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/">打开网页版</a> ·
+  <a href="https://chnragdoll.github.io/yanxishi/#pwa">安装 PWA</a> ·
   <a href="https://chnragdoll.github.io/yanxishi/guide.html#guide/start">使用指南</a> ·
   <a href="https://github.com/CHNragdoll/yanxishi/releases">所有版本</a> ·
   <a href="https://github.com/CHNragdoll/yanxishi/discussions">讨论区</a> ·
@@ -41,7 +43,9 @@
 
 ## 下载研习室
 
-初次使用推荐**轻量版**，打开资料时按需下载。经常断网学习，可以选择**完整版**，书库、指南和演示视频都在本机。
+**长期备考建议直接下载 [Windows 完整离线版](https://chnragdoll.github.io/yanxishi/#windows-offline) 或 [Mac 完整本地版](https://chnragdoll.github.io/yanxishi/#mac-offline)。** 书库、指南和演示视频都在本机。空间有限时可选轻量版，按需下载资料。
+
+[网页版](https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/)免注册，打开即可做题。也可以[安装为 PWA](https://chnragdoll.github.io/yanxishi/#pwa)，从主屏幕或桌面打开同一个网页版。两种方式都使用 Cloudflare 免费服务，首次打开和下载新资料时可能受网络或服务波动影响。安装 PWA 不会自动下载全部资料，断网前请在「下载」里保存需要的试卷。
 
 | 系统 | 轻量版 | 完整版与校验文件 |
 | --- | --- | --- |
@@ -112,6 +116,7 @@ https://github.com/user-attachments/assets/0796e004-f462-4124-ae78-55fa0f0b5372
 
 | 版本 | 备份方法 | 更新入口 |
 | --- | --- | --- |
+| 网页版 / PWA | 「下载 → 本机备份 → 导出备份」，换设备或清除站点数据前请先导出。记录不自动跨设备同步 | 联网后重新打开应用 |
 | Windows | 在控制窗口退出，复制整个 `%LOCALAPPDATA%\Yanxishi` | 控制窗口 → 检查更新 |
 | Mac | 按 ⌘Q 退出，复制整个 `~/Library/Application Support/Yanxishi/` | 研习室 → 检查更新… |
 | Docker | 在 `~/.yanxishi-docker` 中运行 `sh study backup`，另存 `backups` 下的完整编号目录 | 管理页 → 备份并更新 |
